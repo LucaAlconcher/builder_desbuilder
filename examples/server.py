@@ -1,5 +1,7 @@
 from dotenv import load_dotenv
 import os
+import psycopg2
+from psycopg2.extras import RealDictCursor
 from flask import Flask, request, send_file, jsonify, after_this_request
 from flask_cors import CORS
 import traceback
@@ -37,6 +39,31 @@ if FH_API_BASE_URL is None or FH_PROJECT_UUID is None or FH_ORGANIZATION_KEY is 
     raise ValueError("environment variables not set.")
 
 fh_uploader = FHUploader(FH_API_BASE_URL, FH_PROJECT_UUID, FH_ORGANIZATION_KEY)
+
+# --- 1. CONFIGURACIÓN DE BASE DE DATOS ---
+def get_db_connection():
+    return psycopg2.connect(
+        host="localhost",
+        database="postgres",
+        user="postgres",
+        password="lucauali", # Pon tu clave real de Postgres aquí
+        port="5432"
+    )
+
+# --- 2. RUTA PARA LOS ACTIVOS (Buscador) ---
+@app.route('/api/assets', methods=['GET'])
+def get_assets():
+    try:
+        conn = get_db_connection()
+        cur = conn.cursor(cursor_factory=RealDictCursor)
+        cur.execute('SELECT id, name, well_type, model_path FROM activos_pae')
+        assets = cur.fetchall()
+        cur.close()
+        conn.close()
+        return jsonify(assets)
+    except Exception as e:
+        print(f"Error en DB: {e}")
+        return jsonify({"error": str(e)}), 500
 
 @app.route('/generate-mission', methods=['POST'])
 def generate_mission():
@@ -288,6 +315,7 @@ def generate_mission():
         # shutil.rmtree(temp_dir, ignore_errors=True)
         traceback.print_exc()
         return jsonify({"error": str(e)}), 500
+    
 
 if __name__ == '__main__':
     # Run the server on port 5000

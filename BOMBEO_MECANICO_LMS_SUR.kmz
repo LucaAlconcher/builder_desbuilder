@@ -1,0 +1,16120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document id="root_doc">
+    <Schema id="BOMBEO_MECANICO_LMS_SUR" name="BOMBEO_MECANICO_LMS_SUR">
+      <SimpleField name="id" type="string"/>
+      <SimpleField name="timestamp" type="string"/>
+      <SimpleField name="begin" type="string"/>
+      <SimpleField name="end" type="string"/>
+      <SimpleField name="altitudeMode" type="string"/>
+      <SimpleField name="tessellate" type="int"/>
+      <SimpleField name="extrude" type="int"/>
+      <SimpleField name="visibility" type="int"/>
+      <SimpleField name="drawOrder" type="int"/>
+      <SimpleField name="icon" type="string"/>
+    </Schema>
+    <Folder>
+      <name>BOMBEO_MECANICO_LMS_SUR</name>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.1">
+        <name>LS-1</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>LS-1</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>LS-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>YPF.Ch.LS.x-1</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>LS-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420003308</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>0</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>LS-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [LS1]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De exploración</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>700</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>0</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Lagarto Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,93334</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,42703</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>YPF.Ch.LS.x-1</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>10/5/2021</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>46796</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420003308</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>24/2/1966</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>8/4/1966</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000037736</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_10439</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.427025941,-45.9333407120573,699.9999755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.2">
+        <name>PLMS-1</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.LMS.x-1</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420003299</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>923</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>2622</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PLMS-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PLMS1]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De exploración</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>705,7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>705,7</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,89831</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,45048</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.LMS.x-1</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>10/3/2004</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>24/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>10/3/2017</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOM</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>47904</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420003299</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>24/11/1968</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>15/12/1968</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000038806</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_10658</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4504801209999,-45.8983171150572,701.9199755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.3">
+        <name>PG-1</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PG-1</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PG-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.G.x-1</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PG-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420003304</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>10692</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4290</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PG-1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PG1]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De exploración</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>708,5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>708,5</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Guanaco</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,94386</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,43794</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.G.x-1</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>3/11/2011</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>4/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>3/11/2011</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>47717</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420003304</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>16/8/1970</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>20/8/1970</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000018832</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_10801</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4379367289999,-45.9438682000573,704.7299755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.4">
+        <name>PLMS-841</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-841</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-841</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-841</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-841</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400000691</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>20063</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>2848</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PLMS-841</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>713,2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>713,2</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,9016</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,46796</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-841</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>8/2/2005</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>29/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>29/5/2018</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>47976</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400000691</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>18/12/2004 06:30:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>7/1/2005 17:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000039105</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_10911</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.467953063,-45.9016080070573,706.2999755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.5">
+        <name>PLMS-890</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-890</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-890</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-890</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>Rpl PLMS-15</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400002742</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>22548</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4260</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PLMS-890</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>711,35</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>711,35</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,896107</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,462272</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-890</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>28/7/2011</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>25/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>16/6/2016</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOESP</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>136225</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400002742</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>4/6/2011 03:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>29/6/2011 15:30:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-890</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000039298</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_10986</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4622724509999,-45.8961068080572,704.4499755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.6">
+        <name>PG.a-2</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PG.a-2</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PG.a-2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.G.a-2</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PG.a-2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400003117</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>23061</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4437</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PG.A-2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De Avanzada</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>703,92</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>703,92</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Guanaco</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,939108</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,447464</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.G.a-2</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>21/10/2012</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>24/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>1/1/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>144051</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400003117</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>18/6/2012</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>27/7/2012</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PG.a-2</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000018818</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11027</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4474312099999,-45.9390939150573,698.7199755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.7">
+        <name>PZ-1026</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1026</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1026</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1026</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1026</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400001054</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>20434</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>3028</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1026</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>711,58</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>711,58</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,9223</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,51603</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1026</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>26/5/2006</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>1/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>19/5/2020</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>49452</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400001054</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>13/4/2006 13:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>30/4/2006 11:45:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1026</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000023789</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11309</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.5160317369999,-45.9223022240573,707.9799755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.8">
+        <name>PZ-1268</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1268</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1268</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1268</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1268</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400003530</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>23454</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1268</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía Eq VVR-51
+
+Inicio 19/2/018
+
+Fin 22/2/18</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>707,07</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>707,07</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,937575</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,472129</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1268</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>5/4/2018</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>159190</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400003530</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>20/2/2018 02:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>15/3/2018 11:15:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1268</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000024610</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11326</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.472128808,-45.9375749560573,700.8699755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.9">
+        <name>PZ.a-1220</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ.a-1220</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ.a-1220</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z.a-1220</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ.x-1220</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400003175</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>23125</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4436</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ.A-1220</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De Avanzada</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>714,2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>714,2</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,911439</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,4618</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z.a-1220</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>21/10/2012</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>28/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>19/5/2020</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>144061</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400003175</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>24/5/2012 18:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>18/6/2012</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ.a-1220</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000023614</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11364</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.461794765,-45.9114460470572,708.9999755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.10">
+        <name>PZ.a-1211</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ.a-1211</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ.a-1211</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z.a-1211</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ.a-1211</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400003014</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>22933</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4282</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ.A-1211</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De Avanzada</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>703,69</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>703,69</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,935591</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,481443</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z.a-1211</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>13/10/2011</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>9/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>10/3/2021</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>136660</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400003014</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>19/8/2011 02:15:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>16/9/2011 09:30:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ.a-1211</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000023605</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11377</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.481442542,-45.9355907030573,699.8899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.11">
+        <name>PZ-74</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-74</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-74</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.Z-74</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-74</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420004284</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>1537</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>797</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-74</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PZ74]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>712</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>712</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,90575</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,4944</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.Z-74</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>21/4/1997</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>18/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>15/3/2011</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>49143</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420004284</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>14/11/1969</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>6/12/1969</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000042077</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11488</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4943979339999,-45.9057563410572,708.1799755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.12">
+        <name>PZ-801</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-801</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-801</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.Z-801</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-801</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420000988</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>1651</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>970</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-801</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PZ801]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>704</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>704</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,89274</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,47656</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.Z-801</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>8/4/1997</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>24/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>18/1/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>49264</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420000988</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>1/8/1985</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>16/8/1985</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000042100</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11489</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.476560771,-45.8927446140572,700.3899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.13">
+        <name>PZ.x-1104</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ.x-1104</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ.x-1104</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z.x-1104</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ.x-1104</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400002464</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>22230</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>3750</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ.X-1104</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De exploración</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>706,31</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>706,31</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,934936</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,48789</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z.x-1104</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>5/3/2011</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>5/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>21/5/2015</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>135661</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400002464</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>13/1/2011 16:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>5/2/2011</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ.x-1104</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000023675</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11508</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.487890077,-45.9349362900573,701.1099755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.14">
+        <name>PZ-1290</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1290</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1290</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1290</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1290</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400003532</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>23456</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1290</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>710,99</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>710,99</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,902932</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,480494</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1290</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>27/3/2019</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>145950</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400003532</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>17/8/2013 04:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>14/10/2013 03:30:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1290</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000041898</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11678</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4804940939999,-45.9029323830572,706.0899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.15">
+        <name>PZ-1038</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1038</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1038</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1038</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1038</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400002728</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>22533</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4058</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1038</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>712,15</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>712,15</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,918242</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,510903</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1038</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>16/7/2010</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>11/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>1/2/2021</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>134572</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400002728</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>22/5/2010 17:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>12/6/2010 23:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1038</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000023835</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11679</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.510902905,-45.9182422380572,708.8499755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.16">
+        <name>PZ.a-1317</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ.a-1317</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ.a-1317</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z.a-1317</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ.a-1317</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400004287</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>23546</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ.A-1317</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De Avanzada</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>710,09</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>710,09</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,92506</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,487106</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z.a-1317</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>1/2/2025</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>145567</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400004287</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>8/8/2013 13:45:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>25/8/2013 07:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ.a-1317</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000023624</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11741</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.487105598,-45.9250604460573,705.5399755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.17">
+        <name>PZ-1266</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1266</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1266</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1266</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1266</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400003528</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>23452</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4531</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1266</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>715,56</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>715,56</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,910599</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,468296</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1266</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Primario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>26/6/2016</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOESP</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>145313</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400003528</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>30/5/2013 23:30:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>14/6/2013 19:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1266</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000024602</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11746</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4682957059999,-45.9105987460572,711.0099755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.18">
+        <name>PZ-1169</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1169</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1169</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1169</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1169</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400002795</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>22604</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>4114</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1169</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>704,2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>704,2</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,89334</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,486606</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1169</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>6/11/2010</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>13/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>18/1/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>135180</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400002795</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>27/8/2010 20:15:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>28/9/2010 14:15:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1169</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000041805</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11761</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.486606087,-45.8933367500572,697.2999755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.19">
+        <name>PZ-1367</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1367</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1367</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1367</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1367</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400004794</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>24110</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1367</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>707,81</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>707,81</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,922104</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,501793</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1367</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>16/10/2015</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>155303</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400004794</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>1/9/2015 19:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>20/9/2015 15:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1367</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000024832</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11980</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.5017930189999,-45.9221042810573,704.5099755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.20">
+        <name>PZ-1031</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1031</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1031</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1031</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1031</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400000913</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>20274</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>2924</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1031</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>708,87</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>708,87</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,89531</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,48317</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1031</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>9/12/2005</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>23/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>3/9/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>POZOPO</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>49457</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400000913</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>20/9/2005 01:30:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>28/10/2005 20:15:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1031</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000041762</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_11997</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4831684279999,-45.8953146060572,704.7699755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.21">
+        <name>PZ-1495(d)</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1495(d)</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1495(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1495(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1495(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400005671</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1495(D)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía Eq VVR-51
+
+Inicio 11/6/19
+
+Fin 17/6/19</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>706,74</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>706,74</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,884284</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,47466</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1495(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>20/12/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>161224</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400005671</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>12/6/2019 15:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>11/8/2019 04:15:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1495(d)</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000074492</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_12138</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.474659945,-45.8842836560572,700.5399755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.22">
+        <name>PZ-1540(d)</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1540(d)</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1540(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1540(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1540(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006190</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 23/7/23
+
+Fin 27/7/23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>717,62</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>717,62</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,912586</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,499248</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1540(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>13/1/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>164691</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006190</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>23/7/2023 22:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>31/8/2023 10:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1540(d)</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000139355</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_12286</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.49924665,-45.9125850870573,711.4199755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.23">
+        <name>PZ-1291</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1291</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1291</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1291</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1291</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400005079</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>24373</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-1291</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-51
+
+Inicio: 20/10/16 
+
+Fin: 24/10/16</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>712,19</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>712,19</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,906345</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,49676</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1291</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>2/7/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>157517</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400005079</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>21/10/2016 20:45:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>27/11/2016 11:15:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1291</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000041903</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_12366</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.496760165,-45.9063454480572,705.9899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.24">
+        <name>PLMS-1016</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1016</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1016</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1016</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1016</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006731</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 24/4/23
+
+Fin 28/4/23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>708,54</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>708,54</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,90777</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,43865</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1016</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>18/5/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>164433</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006731</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>24/4/2023 19:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>27/5/2023 06:30:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1016</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000130458</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_12923</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.438648894,-45.9077715640572,703.9899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.25">
+        <name>PLMS-1041</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1041</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1041</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1041</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1041</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006841</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 12/1/24
+
+fin 16/1/24</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>705,72</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>705,72</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,915149</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,439059</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1041</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>17/2/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>165078</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006841</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>12/1/2024 11:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>30/1/2024 22:30:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1041</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000147464</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_12927</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.439059287,-45.9151492170572,701.1699755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.26">
+        <name>PLMS-1034(d)</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1034(d)</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1034(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1034(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1034(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006791</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 8/11/23
+
+Fin 11/11/23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>704,74</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>704,74</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,909137</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,432231</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1034(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>24/12/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>164909</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006791</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>8/11/2023 13:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>28/11/2023</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1034(d)</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000140459</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13074</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.432230045,-45.9091383260572,698.5399755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.27">
+        <name>PLMS-1017</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1017</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1017</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1017</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1017</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006732</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>705,38</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>705,38</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,90399</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,435628</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1017</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>2/7/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>164513</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006732</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>29/5/2023 03:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>9/6/2023 21:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1017</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000138374</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13118</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.435626487,-45.9039877030573,700.8299755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.28">
+        <name>PLMS-1014</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1014</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1014</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1014</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1014</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006602</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 5/2/23
+
+Fin 9/2/23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>704,74</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>704,74</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,902671</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,439085</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1014</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>16/4/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>164130</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006602</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>5/2/2023 21:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>24/2/2023 09:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1014</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000129612</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13126</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4390861379999,-45.9026704990572,700.1899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.29">
+        <name>PZ-76</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-76</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-76</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.Z-76</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-76</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420004296</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>1539</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>3032</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-76</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PZ76]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>713,2</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>713,2</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,90126</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,48317</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.Z-76</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>10/12/2005</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>3/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>17/7/2019</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>49145</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420004296</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>10/3/1970</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>17/3/1970</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000042088</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13127</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4831681159999,-45.9012647000572,709.3899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.30">
+        <name>PLMS-1039</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1039</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1039</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1039</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1039</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006840</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 14/12/23
+
+Fin 19/12/23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>707,4</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>707,4</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,911291</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,435721</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1039</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>4/2/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>165080</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006840</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>14/12/2023 19:30:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>17/1/2024 08:30:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1039</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000144430</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13159</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4357201249999,-45.9112931820572,701.1999755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.31">
+        <name>PZ-1681</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1681</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1681</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1681</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1681</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006790</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 27/9/23
+
+Fin 30/9/23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>715,08</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>715,08</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,911166</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,45541</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1681</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>10/11/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>164849</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006790</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>27/9/2023 02:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>24/10/2023 04:15:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1681</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000139996</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13186</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.455410344,-45.9111657750573,708.8799755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.32">
+        <name>PLMS-19</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-19</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-19</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.LMS-19</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-19</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420003754</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>933</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PLMS-19</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PLMS19]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>702,7</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>702,7</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,88461</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,46706</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.LMS-19</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>25/8/2021</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>47923</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420003754</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>2/7/1970</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>31/7/1970</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000038848</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13197</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.467058062,-45.8846125590572,698.8999755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.33">
+        <name>PLMS-1032</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1032</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1032</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1032</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1032</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006822</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 9/12/23
+
+Fin 13/12/23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>705,22</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>705,22</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,907474</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,432577</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1032</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>9/4/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>165304</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006822</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>9/12/2023 14:45:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>13/3/2024 13:15:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1032</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000144076</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13235</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.432577592,-45.9074735610572,699.0199755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.34">
+        <name>PLMS-1040</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1040</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1040</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1040</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1040</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006777</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>708,96</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>708,96</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,913832</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,435622</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1040</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>24/11/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>164839</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006777</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>20/10/2023 06:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>2/11/2023 18:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1040</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000140222</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13255</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.435622065,-45.9138339540573,700.9599755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.35">
+        <name>PLMS-1037</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1037</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1037</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1037</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1037</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006838</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55
+
+Inicio 7/1/24
+
+Fin 11/1/24</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>708,26</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>708,26</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,914003</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,441939</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1037</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>19/2/2025</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>165081</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006838</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>7/1/2024 05:30:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>24/1/2024 02:45:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1037</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000147415</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13346</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.441939109,-45.9140029010572,702.0599755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.36">
+        <name>PLMS-14</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-14</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.LMS-14</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420003645</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>928</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>1350</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PLMS-14</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PLMS14]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>699,6</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>699,6</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,88975</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,46276</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.LMS-14</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>31/3/1997</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>15/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>19/5/2016</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>47917</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420003645</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>18/11/1969</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>11/1/1970</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000038827</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13386</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.462757015,-45.8897516060572,695.8799755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.37">
+        <name>PLMS-835</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-835</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-835</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-835</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-835</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>AVTDC1UA7I</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>0</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>2498</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PLMS-835</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PLMS835]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>712,02</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>712,02</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,9022</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,46018</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-835</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>26/9/2003</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>10/10/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>18/1/2023</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>47970</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420000073</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>4/8/2003</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>20/8/2003</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000039077</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13387</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.460177345,-45.9022067190572,705.3199755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.38">
+        <name>PZ-1682</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-1682</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-1682</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.Z-1682</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-1682</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006904</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55 Inicio 4/5/24 Fin 6/5/24</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>715,9</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>715,9</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,910214</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,45859</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.Z-1682</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-Z1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z10</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>4/10/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>165745</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006904</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>4/5/2024 19:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>9/9/2024 14:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PZ-1682</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000149045</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>3A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13817</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.4585907479999,-45.9102128250573,709.6999755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.39">
+        <name>PLMS-1043</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1043</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1043</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1043</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1043</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400006910</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>711,71</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>711,71</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>GL</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,911649</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,448301</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1043</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>23/12/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>165300</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400006910</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>19/2/2024 05:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>1/3/2024 18:00:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000148142</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13919</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.44830208,-45.9116480080573,707.1599755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.40">
+        <name>PZ-817</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PZ-817</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PZ-817</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>AOC.Ch.Z-817</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PZ-817</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5420000886</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>1667</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>187</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>PZ-817</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>ID de Planilla San Jorge: [PZ817]</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>703,1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>703,1</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>Zorro</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,88829</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,47538</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>AOC.Ch.Z-817</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>1/4/1997</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>24/9/2012</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-Z5</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>22/7/2016</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>49280</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5420000886</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>16/12/1986</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>24/12/1986</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000042116</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_13987</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.475373982,-45.8882975800572,699.4899755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.41">
+        <name>PLMS-1046</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1046</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1046</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1046</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1046</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400007218</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55 Inicio 5/11/24 Fin 7/11/24</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>714,23</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>714,23</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,91401</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,44866</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1046</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>7/2/2025</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>166285</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400007218</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>5/11/2024</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>9/1/2025 22:45:00</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000151933</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_14201</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.448661968,-45.9140137630572,706.2299755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="BOMBEO_MECANICO_LMS_SUR.42">
+        <name>PLMS-1051(d)</name>
+        <description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>PLMS-1051(d)</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Nombre PAE</td>
+
+<td>PLMS-1051(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID</td>
+
+<td>PAE.Ch.LMS-1051(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Nombre inicial</td>
+
+<td>PLMS-1051(d)</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID sist</td>
+
+<td>5400007251</td>
+
+</tr>
+
+<tr>
+
+<td>ID Dims</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ID Bdiep</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Equipo MPX</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Instalacion MPX</td>
+
+<td>142</td>
+
+</tr>
+
+<tr>
+
+<td>Comentarios</td>
+
+<td>Perforó Guía VVR-55 Inicio 30/11/2024 Fin 1/12/2024</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Clase</td>
+
+<td>De desarrollo</td>
+
+</tr>
+
+<tr>
+
+<td>Elevacion</td>
+
+<td>704,73</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>KB Elevacion</td>
+
+<td>704,73</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo elevacion</td>
+
+<td>KB</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>UG</td>
+
+<td>Golfo San Jorge</td>
+
+</tr>
+
+<tr>
+
+<td>Lease</td>
+
+<td>Cerro Dragón</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>YACIMIENTO_PROD</td>
+
+<td>La Madreselva Sur</td>
+
+</tr>
+
+<tr>
+
+<td>Lat</td>
+
+<td>-45,91217</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Long</td>
+
+<td>-68,42947</td>
+
+</tr>
+
+<tr>
+
+<td>Provisorio</td>
+
+<td>N</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Sigla oficial</td>
+
+<td>PAE.Ch.LMS-1051(d)</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha primer control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha último control aprobado</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>P de petroleo</td>
+
+<td>PTC-VH1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P de gas</td>
+
+<td>PCG-VH1</td>
+
+</tr>
+
+<tr>
+
+<td>P IA</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>P IG</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Bateria</td>
+
+<td>Bateria-LMS1</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Compresor</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr>
+
+<td>Tipo prod</td>
+
+<td>Productor Secundario</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Estado</td>
+
+<td>Activo</td>
+
+</tr>
+
+<tr>
+
+<td>SE</td>
+
+<td>BombeoMecanico</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha se</td>
+
+<td>21/3/2025</td>
+
+</tr>
+
+<tr>
+
+<td>Pump_Off</td>
+
+<td>&lt;Null&gt;</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>IDPOZOSEN</td>
+
+<td>166349</td>
+
+</tr>
+
+<tr>
+
+<td>UWI</td>
+
+<td>5400007251</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Fecha de inicio de Perforación</td>
+
+<td>1/12/2024 06:00:00</td>
+
+</tr>
+
+<tr>
+
+<td>Fecha de fin de Perforación</td>
+
+<td>6/3/2025</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ESTACA_NOMBRE</td>
+
+<td>PLMS-1051(d)</td>
+
+</tr>
+
+<tr>
+
+<td>SAP OBJNR</td>
+
+<td>IF?0100000000000152267</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>ASSET</td>
+
+<td>2A</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>
+
+]]></description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#BOMBEO_MECANICO_LMS_SUR">
+            <SimpleData name="id">ID_14213</SimpleData>
+            <SimpleData name="altitudeMode">clampToGround</SimpleData>
+            <SimpleData name="tessellate">-1</SimpleData>
+            <SimpleData name="extrude">0</SimpleData>
+            <SimpleData name="visibility">-1</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -68.429473985,-45.9121734600572,698.5299755
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="DOCK">
+        <name>DOCK</name>
+        <Point>
+          <coordinates>
+            -68.4542618922248,-45.9125685435975,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
